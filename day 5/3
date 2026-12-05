@@ -1,0 +1,17 @@
+#include <cplib.h>
+#include <stdio.h>
+
+#define MAXN 100005
+
+typedef long long ll;
+
+char line[MAXN];
+int N;
+int M;
+
+int dirs[4][2] = { {0, 1}, {1, 0}, {0, -1}, {-1, 0}};
+int dirs[8][2] = { {0, 1}, {1, 0}, {0, -1}, {-1, 0}, {1, 1}, {-1, -1}, {-1, 1}, {1, -1}};
+
+int main() {
+  return 0;
+}
